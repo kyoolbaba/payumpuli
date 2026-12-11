@@ -1,0 +1,10 @@
+# Whitelist: only SQL and notes are tracked. Data, PDFs, images, transcripts, decks stay local.
+*
+!.gitignore
+!README.md
+!context.md
+!convo.md
+!PROJECT_LOG.md
+!target_build_draft.sql
+!sql/
+!sql/**
